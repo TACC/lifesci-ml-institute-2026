@@ -18,5 +18,4 @@ how to find and use pre-trained models from the web.
 
    model_to_production
    data_standardization_and_pipelines
-   model_quality
    finding_running_models
